@@ -134,8 +134,8 @@ const App = () => {
                 }, 5000)
             })
             .catch(error => {
-                console.error('Error adding person:', error)
-                setErrorMessage(`Failed to add ${newName}`)
+                console.log(error.response.data)
+                setErrorMessage(error.response.data.error)
                 setTimeout(() => {
                     setErrorMessage(null)
                 }, 5000)
